@@ -8,7 +8,7 @@ Live numbers come from a Node server (`server.js`). It fetches the contribution 
 node server.js
 ```
 
-Public URL: `https://gh-badges-nine.vercel.app`. In the examples below the login is `username` — replace it with yours. Locally the same path is `http://127.0.0.1:8787/fallout?user=username`. An optional `GITHUB_TOKEN` switches the request to the official GraphQL API.
+Public URL: `https://gh-badges-nine.vercel.app`. In the examples below the login is `username` — replace it with yours. Locally the same path is `http://127.0.0.1:8787/fallout?user=username`. An optional `GITHUB_TOKEN` switches the request to the official GraphQL API. The day boundary defaults to `Europe/Moscow`; set `BADGE_TIME_ZONE` to another IANA time zone if needed.
 
 ## How to embed
 
